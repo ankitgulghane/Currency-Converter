@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Currency Converter</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://cdn.boxicons.com/fonts/basic/boxicons.min.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <div class="mini-container">
+        <h3 class="heading">Currency Converter</h3>
+        <p>Enter Amount</p>
+        <input class="inputbox" type="number" />
+        <div class="selects">
+          <div class="selectone">
+            <p>From</p>
+            <div class="selectone-main">
+              <img src="" />
+              <select id="from">
+                <option selected disabled hidden></option>
+              </select>
+            </div>
+          </div>
+          <i class="bx bx-swap-horizontal"></i>
+          <div class="selecttwo">
+            <p>To</p>
+            <div class="selecttwo-main">
+              <img src="" />
+              <select id="to">
+                <option selected disabled hidden></option>
+              </select>
+            </div>
+          </div>
+        </div>
+        <span class="output">Output Shows here</span>
+        <div class="btn-div">
+          <button class="exchange-btn">Get Exchange Rate</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="codes.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

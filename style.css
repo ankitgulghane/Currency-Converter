@@ -1,0 +1,111 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+p {
+  font-size: 0.9rem;
+}
+.container {
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-image: url("bckgrd.jpg");
+  background-size: cover;
+}
+.mini-container {
+  padding: 25px;
+  height: 50%;
+  width: 20%;
+  background-color: transparent;
+  border: 3px solid white;
+  border-radius: 1rem;
+  /* border: none; */
+  backdrop-filter: blur(10px);
+}
+.heading {
+  margin: 5px 15px 25px 0px;
+  text-align: start;
+  color: white;
+  text-shadow: 3px 3px 4px black;
+}
+.inputbox {
+  margin: 3px 0px 10px 0px;
+  height: 10%;
+  width: 100%;
+  padding: 5px;
+  border-radius: 6px;
+  /* border: none; */
+  border: 1px solid rgb(255, 255, 255);
+  font-size: 0.9rem;
+  background-color: transparent;
+  color: white;
+}
+.selects {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  margin-bottom: 1.5rem;
+  margin-top: 1.5rem;
+}
+.selects i {
+  font-size: 1.5rem;
+  padding-bottom: 5px;
+  color: white;
+}
+.selectone select {
+  width: 6rem;
+  background-color: transparent;
+  border-radius: 4px;
+  border: none;
+  cursor: pointer;
+}
+.selectone-main {
+  display: flex;
+  border: 1px solid white;
+  padding: 3px;
+  border-radius: 6px;
+}
+.selectone-main img {
+  max-width: 1.75rem;
+}
+.selecttwo select {
+  width: 6rem;
+  background-color: transparent;
+  border-radius: 4px;
+  border: none;
+  cursor: pointer;
+}
+.selecttwo-main {
+  display: flex;
+  border: 1px solid white;
+  padding: 3px;
+  border-radius: 6px;
+}
+.selecttwo-main img {
+  max-width: 1.75rem;
+}
+.output {
+  margin: 2.5rem 0 1.5rem 0;
+  /* text-align: center; */
+  cursor: no-drop;
+  color: white;
+  text-shadow: 2px 2px 8px black;
+}
+.btn-div {
+  display: flex;
+  justify-content: center;
+  margin-top: 3rem;
+}
+.exchange-btn {
+  width: 90%;
+  background-color: #780000;
+  color: white;
+  padding: 5px 20px 5px 20px;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+}
